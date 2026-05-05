@@ -1,0 +1,22 @@
+[
+  {"id": 1, "question": "Who is the CEO of OpenAI?", "answer": "Sam Altman"},
+  {"id": 2, "question": "Which company partners with OpenAI and also owns Azure?", "answer": "Microsoft"},
+  {"id": 3, "question": "What year was NVIDIA founded?", "answer": "1993"},
+  {"id": 4, "question": "Which company is headquartered in Mountain View?", "answer": "Google"},
+  {"id": 5, "question": "Who co-founded Google?", "answer": "Larry Page, Sergey Brin"},
+  {"id": 6, "question": "What cloud platform belongs to Amazon?", "answer": "AWS"},
+  {"id": 7, "question": "Which AI company created Claude?", "answer": "Anthropic"},
+  {"id": 8, "question": "Which company acquired GitHub?", "answer": "Microsoft"},
+  {"id": 9, "question": "Who leads NVIDIA?", "answer": "Jensen Huang"},
+  {"id": 10, "question": "Which company is connected to both ChatGPT and Azure?", "answer": "Microsoft"},
+  {"id": 11, "question": "What parent company does Google operate under?", "answer": "Alphabet"},
+  {"id": 12, "question": "Which company has products Instagram and WhatsApp?", "answer": "Meta"},
+  {"id": 13, "question": "Who is the CEO of Amazon?", "answer": "Andy Jassy"},
+  {"id": 14, "question": "Which company is headquartered in Redmond?", "answer": "Microsoft"},
+  {"id": 15, "question": "Name a company connected to Elon Musk and founded in 2015.", "answer": "OpenAI"},
+  {"id": 16, "question": "Which company works with Amazon and Google on AI models?", "answer": "Anthropic"},
+  {"id": 17, "question": "Which company has both GPUs and CUDA as products?", "answer": "NVIDIA"},
+  {"id": 18, "question": "Which company is based in Menlo Park?", "answer": "Meta"},
+  {"id": 19, "question": "Which company has Sam Altman as both CEO and co-founder?", "answer": "OpenAI"},
+  {"id": 20, "question": "Which company is associated with Autopilot?", "answer": "Tesla"}
+]

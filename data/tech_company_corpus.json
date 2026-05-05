@@ -1,0 +1,92 @@
+[
+  {
+    "company": "OpenAI",
+    "founded_in": 2015,
+    "headquarters": "San Francisco",
+    "ceo": "Sam Altman",
+    "cofounders": ["Sam Altman", "Elon Musk", "Greg Brockman", "Ilya Sutskever", "Wojciech Zaremba", "John Schulman"],
+    "products": ["ChatGPT", "GPT-4", "DALL-E"],
+    "partnerships": ["Microsoft"],
+    "investors": ["Microsoft"],
+    "domain": "AI research and deployment",
+    "text": "OpenAI is an AI research and deployment company founded in 2015. Sam Altman serves as CEO. The organization was co-founded by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, Wojciech Zaremba, and John Schulman. OpenAI is headquartered in San Francisco. Its flagship products include ChatGPT, GPT-4, and DALL-E. Microsoft is both a major investor and strategic partner of OpenAI."
+  },
+  {
+    "company": "Microsoft",
+    "founded_in": 1975,
+    "headquarters": "Redmond",
+    "ceo": "Satya Nadella",
+    "cofounders": ["Bill Gates", "Paul Allen"],
+    "products": ["Azure", "GitHub", "Copilot", "Windows"],
+    "partnerships": ["OpenAI"],
+    "acquisitions": ["GitHub", "LinkedIn"],
+    "domain": "Cloud computing and enterprise software",
+    "text": "Microsoft was founded in 1975 by Bill Gates and Paul Allen and is headquartered in Redmond. Satya Nadella is the CEO. Key products and platforms include Azure, GitHub, Copilot, and Windows. Microsoft acquired GitHub and LinkedIn. It is also a strategic partner and investor of OpenAI."
+  },
+  {
+    "company": "Google",
+    "founded_in": 1998,
+    "headquarters": "Mountain View",
+    "ceo": "Sundar Pichai",
+    "cofounders": ["Larry Page", "Sergey Brin"],
+    "products": ["Search", "Gmail", "Gemini", "YouTube", "Android"],
+    "subsidiaries": ["YouTube"],
+    "parent_company": "Alphabet",
+    "domain": "Internet services and AI",
+    "text": "Google was founded in 1998 by Larry Page and Sergey Brin. The company is headquartered in Mountain View and led by CEO Sundar Pichai. Important products and platforms include Search, Gmail, Gemini, YouTube, and Android. Google operates under the parent company Alphabet."
+  },
+  {
+    "company": "NVIDIA",
+    "founded_in": 1993,
+    "headquarters": "Santa Clara",
+    "ceo": "Jensen Huang",
+    "cofounders": ["Jensen Huang", "Chris Malachowsky", "Curtis Priem"],
+    "products": ["GPUs", "CUDA", "DGX"],
+    "partnerships": ["Microsoft", "Google", "OpenAI"],
+    "domain": "AI hardware and accelerated computing",
+    "text": "NVIDIA was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. The company is headquartered in Santa Clara and led by Jensen Huang. NVIDIA is known for GPUs, CUDA, and DGX systems. It works with Microsoft, Google, and OpenAI in the broader AI ecosystem."
+  },
+  {
+    "company": "Meta",
+    "founded_in": 2004,
+    "headquarters": "Menlo Park",
+    "ceo": "Mark Zuckerberg",
+    "cofounders": ["Mark Zuckerberg"],
+    "products": ["Facebook", "Instagram", "WhatsApp", "Llama"],
+    "acquisitions": ["Instagram", "WhatsApp"],
+    "domain": "Social platforms and open AI models",
+    "text": "Meta, originally founded as Facebook in 2004, is headquartered in Menlo Park and led by Mark Zuckerberg. Major products include Facebook, Instagram, WhatsApp, and the Llama family of models. Meta acquired Instagram and WhatsApp."
+  },
+  {
+    "company": "Amazon",
+    "founded_in": 1994,
+    "headquarters": "Seattle",
+    "ceo": "Andy Jassy",
+    "cofounders": ["Jeff Bezos"],
+    "products": ["AWS", "Alexa", "Prime Video"],
+    "subsidiaries": ["AWS"],
+    "domain": "E-commerce and cloud computing",
+    "text": "Amazon was founded in 1994 by Jeff Bezos. The company is headquartered in Seattle and led by CEO Andy Jassy. Amazon's major businesses include AWS, Alexa, and Prime Video. AWS is Amazon's cloud computing arm."
+  },
+  {
+    "company": "Anthropic",
+    "founded_in": 2021,
+    "headquarters": "San Francisco",
+    "ceo": "Dario Amodei",
+    "cofounders": ["Dario Amodei", "Daniela Amodei"],
+    "products": ["Claude"],
+    "partnerships": ["Amazon", "Google"],
+    "domain": "AI safety and foundation models",
+    "text": "Anthropic is an AI company founded in 2021 by Dario Amodei and Daniela Amodei. It is headquartered in San Francisco, and Dario Amodei serves as CEO. The company's flagship model family is Claude. Anthropic works with Amazon and Google."
+  },
+  {
+    "company": "Tesla",
+    "founded_in": 2003,
+    "headquarters": "Austin",
+    "ceo": "Elon Musk",
+    "cofounders": ["Martin Eberhard", "Marc Tarpenning", "Ian Wright", "JB Straubel", "Elon Musk"],
+    "products": ["Model S", "Model 3", "Autopilot"],
+    "domain": "Electric vehicles and AI-assisted autonomy",
+    "text": "Tesla was founded in 2003 and is headquartered in Austin. Elon Musk is the CEO and one of the company's co-founders. Well-known Tesla products include Model S, Model 3, and Autopilot."
+  }
+]
